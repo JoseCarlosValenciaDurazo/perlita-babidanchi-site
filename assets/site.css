@@ -246,6 +246,24 @@ button[type=submit]:hover{background:var(--accent-deep);border-color:var(--accen
 .mapfig{margin:0 0 2rem;background:var(--paper);border:1px solid var(--line);}
 .mapfig img{width:100%;height:auto;display:block;}
 .mapfig figcaption{font-family:var(--sans);font-size:.8rem;color:var(--slate);padding:.65rem .9rem .75rem;border-top:1px solid var(--line);}
+.mapfig a{display:block;cursor:zoom-in;}
+.mapfig a + a{border-top:1px solid var(--line);}
+.mapfig a:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+
+/* Tarjeta de descarga destacada (una sola pieza a todo el ancho) */
+.docfeature{display:grid;grid-template-columns:minmax(0,26rem) minmax(0,1fr);gap:2.2rem;align-items:center;margin-top:2rem;padding:1.1rem;background:var(--stone);border:1px solid var(--line);text-decoration:none;color:inherit;transition:border-color .16s ease,box-shadow .16s ease;}
+.docfeature .cover{border:1px solid var(--line);background:var(--paper);overflow:hidden;aspect-ratio:5/4;display:block;}
+.docfeature .cover img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
+.docfeature .df-body{display:flex;flex-direction:column;align-items:flex-start;gap:.6rem;}
+.docfeature h3{font-size:1.3rem;line-height:1.25;}
+.docfeature p{font-size:1rem;color:var(--slate);max-width:52ch;}
+.docfeature .tag{font-family:var(--mono);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);}
+.docfeature .btn{margin-top:.5rem;}
+a.docfeature:hover{border-color:var(--accent);box-shadow:0 4px 18px rgba(18,22,26,.10);}
+a.docfeature:hover h3{color:var(--accent-deep);}
+a.docfeature:hover .btn-solid{background:var(--accent-deep);border-color:var(--accent-deep);}
+a.docfeature:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+@media (max-width:700px){.docfeature{grid-template-columns:minmax(0,1fr);gap:1rem;}}
 
 .cards.three{grid-template-columns:repeat(3,minmax(0,1fr));}
 .cards.four{grid-template-columns:repeat(4,minmax(0,1fr));}
